@@ -4,10 +4,10 @@
 ### 📃 Inhoudsopgave
 * [Opdracht criteria ✅]()
 * [Analyseren 🔍](https://github.com/DikkeTimo/proof-of-concept-Sportiek/wiki/1.-Analyseren-%F0%9F%94%8D)
-* [Ontwerpen ✏️]()
-* [Bouwen 🔨]()
-* [Integreren ♾]()
-* [Testen 🩺]()
+* [Ontwerpen ✏️](https://github.com/DikkeTimo/proof-of-concept-Sportiek/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F)
+* [Bouwen 🔨](https://github.com/DikkeTimo/proof-of-concept-Sportiek/wiki/3.-Bouwen-%F0%9F%94%A8)
+* [Integreren ♾](https://github.com/DikkeTimo/proof-of-concept-Sportiek/wiki/4.-Integreren-%E2%99%BE)
+* [Testen 🩺](https://github.com/DikkeTimo/proof-of-concept-Sportiek/wiki/5.-Testen-%F0%9F%A9%BA)
 
 # 
 
