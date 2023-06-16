@@ -7,4 +7,12 @@
 
 ## Debriefing 
 
-[Sportiek briefing.pdf](https://github.com/DikkeTimo/proof-of-concept-Sportiek/files/11755819/Sportiek.briefing.pdf)
+Contactgegevens
+• Sportiek Reizen
+• Maikel van Rijswijk (maikel@sportiek.com)
+• 05-06-23 Startdatum
+• 22-06-23 Oplevering
+
+Achtergrondinformatie
+Sportiek reizen biedt wintersport reizen aan met accommodatie en skipas, dit maakt het voor de
+klant erg compleet en zijn er geen zorgen voor onverwachte kosten voor de klant.
